@@ -134,7 +134,7 @@ a.tag:hover{background:var(--yel);border-color:var(--yel);color:var(--bg);transi
 .btn.big{min-height:58px;font-size:var(--fs-lead);padding:0 30px}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 
-.say{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--line-2);background:transparent;color:var(--screen);flex:none;vertical-align:middle;transition:scale var(--m-out),background var(--m-out),color var(--m-out),border-color var(--m-out)}
+.say{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line-2);background:transparent;color:var(--screen);flex:none;vertical-align:middle;transition:scale var(--m-out),background var(--m-out),color var(--m-out),border-color var(--m-out)}
 .say:hover{scale:1.06;background:var(--yel);border-color:var(--yel);color:var(--bg);transition-duration:var(--m-in)}
 .say svg{width:15px;height:15px}
 .say.on{background:var(--yel);border-color:var(--yel);color:var(--bg);animation:pulse .6s ease infinite alternate}
@@ -513,6 +513,7 @@ s.bad{text-decoration-color:var(--rec);text-decoration-thickness:2px}
 @media (min-width:600px){.qo{grid-template-columns:repeat(3,1fr)}}
 .qo button{border:1.5px solid var(--line-2);background:transparent;color:var(--screen);min-height:56px;padding:6px 14px;border-radius:6px;font:500 var(--fs-lead)/1.15 var(--f-head);transition:translate var(--m-out),background var(--m-out),border-color var(--m-out),color var(--m-out)}
 .qo button:hover:not(:disabled){border-color:var(--screen);background:var(--panel-2);translate:0 -1px}
+.qo button:disabled:not(.ok):not(.bad),.vq .vo button:disabled:not(.ok):not(.bad){opacity:.5;cursor:default}
 .qo button.ok{background:var(--ok);border-color:var(--ok);color:var(--bg)}
 .qo button.bad{background:var(--rec);border-color:var(--rec);color:var(--bg)}
 .qx{margin-top:16px;padding:14px 16px;background:var(--bg-2);border:1px solid var(--line);border-radius:6px;font-size:var(--fs-base);min-height:3.2em;display:flex;gap:10px;align-items:flex-start}
